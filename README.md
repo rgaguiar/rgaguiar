@@ -1,46 +1,49 @@
-<sub>*IA Engineer na AKAD*</sub>
+<h1 align="center">Rafael Aguiar</h1>
 
-[![author](https://img.shields.io/badge/author-Rafael-cyan.svg)](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6)
+<p align="center">
+  <b>AI Engineer · Cientista de Dados Sênior</b><br>
+  LLMs, agentes e MLOps em produção · Modelagem de pricing e risco em seguros<br>
+  Fortaleza, CE · Aberto a oportunidades (remoto)
+</p>
 
-# Sobre mim:
+<p align="center">
+  <a href="https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Aguiar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Olá, me chamo Rafael Aguiar. Sou graduado em Estatística pela Universidade Federal do Ceará (UFCe), especialista em Ciência de Dados pelo Centro Universitário Farias Brito (FBuni) e atualmente trabalho como cientista de dados. Neste repositório você encontrará meus projetos de Data Science. Sinta-se à vontade para entrar em contato comigo, fazer sugestões ou propor novas ideias para projetos.
-* [Curriculum](https://github.com/rgaguiar/curriculum)  
+---
 
-**Ferramentas**  
+## Sobre
 
-![](https://img.shields.io/badge/Python-informational?style=plastic&logo=Python&logoColor=white&color=blue)
-![](https://img.shields.io/badge/R-informational?style=plastic&logo=R&logoColor=white&color=darkblue)
-![](https://img.shields.io/badge/SQL-informational?style=plastic&logo=MySQL&logoColor=white&color=teal)
-![](https://img.shields.io/badge/Tableau-informational?style=plastic&logo=Tableau&logoColor=white&color=red)
-![](https://img.shields.io/badge/Amazon_AWS-232F3E?style=plastic&logo=amazon-aws&logoColor=white)
-![](https://img.shields.io/badge/Power_Bi-F2C811?style=plastic&logo=powerbi&logoColor=black)
+Estatístico (UFC), especialista em Ciência de Dados e mestre em IA (IA generativa e visão computacional).
+Coloco modelos e agentes em produção: do dado ao deploy, com avaliação, monitoramento e foco em resultado de negócio.
+Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente).
 
-**Bilbiotecas Py** 
+## No que eu trabalho
 
-![](https://img.shields.io/badge/Pandas-informational?style=flat&logo=pandas&logoColor=white&color=150458)
-![](https://img.shields.io/badge/ScikitLearn-informational?style=flat&logo=scikit-learn&logoColor=white&color=red)
-![](https://img.shields.io/badge/NumPy-informational?style=flat&logo=numpy&logoColor=white&color=013243)
-![](https://img.shields.io/badge/SciPy-informational?style=flat&logo=scipy&logoColor=white&color=8CAAE6)
-![](https://img.shields.io/badge/Keras-informational?style=plastic&logo=keras&logoColor=white&color=red)
-![](https://img.shields.io/badge/TensorFlow-informational?style=plastic&logo=tensorFlow&logoColor=white&color=orange)
+| Área | O que eu faço |
+|---|---|
+| **IA generativa e agentes** | Agentes com RAG, multiagentes, ferramentas e memória; avaliação e deploy |
+| **MLOps / LLMOps** | Pipelines, versionamento, observabilidade e deploy de modelos e agentes |
+| **Modelagem em seguros** | Pricing (GLM Tweedie, XGBoost, SHAP), frequência × severidade, risco |
+| **Ensino** | Cursos e formação em IA, dados e Python |
 
-# 
-Projetos em Python:
-* [U-Net: Redes Convolucionais para Segmentação de Imagens Biomédicas](https://www.kaggle.com/code/rafaellgomes/u-net-segmenta-o-pulmonar)
-* [Análise de dados textuais do relatório final da CPI da COVID](https://github.com/rgaguiar/rgaguiar/blob/main/analise_dados_textuais_CPI_COVID.ipynb)
-* [Análise exploratória de dados públicos: Despesas pela Cota de Exercício da Atividade Palamentar](https://github.com/rgaguiar/dados-publicos/blob/master/CotaParlamentar.ipynb)
+## Stack
 
+`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `Agno` · `Gradio` · `Docker` · `GCP (Cloud Run)` · `uv`
 
-Projetos em R:
+## Projetos em destaque
 
-Projetos em Desenvolvimento:
-* [Prever quais são os colaboradores mais propensos a sair do emprego. Um caso usando Redes Neurais](https://github.com/rgaguiar/deep-learning-RH/blob/main/DeepLearning_RH.ipynb)
-* Análise Fatorial: Uma Aplicação com Dados Criminais dos Estados Brasileiros.
+> Troque os itens abaixo conforme os projetos que você quiser fixar (4 a 6). Cada um deve ter um README com problema, demo, arquitetura e resultado.
 
+- **[supermercado-ia](https://github.com/rgaguiar/supermercado-ia)**: bot de pedidos por chat para supermercado (LLM, carrinho, catálogo e pedidos). <!-- adicionar: demo e resultado -->
+- **[Ciência de Dados para Seguros](https://github.com/rgaguiar/Ciencia-de-Dados-para-Seguros)**: curso aberto com 6 fases, de estatística a MLOps, aplicado a seguros.
+- **[mlops-projects](https://github.com/rgaguiar/mlops-projects)**: projetos de MLOps ponta a ponta. <!-- adicionar: descrição e arquitetura -->
+- <!-- adicionar: projeto de agente com RAG e avaliação, com link para o demo -->
 
- 
-#
-[![Linkedin](https://img.shields.io/badge/-Rafael%20Aguiar-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6/)](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6)
+## Artigos e conteúdo
 
+Compartilho conteúdo sobre LLMs, agentes e dados no Instagram: [@dev.ialab](https://www.instagram.com/dev.ialab).
 
+## Contato
+
+Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6).
