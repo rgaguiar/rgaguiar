@@ -25,7 +25,7 @@ Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente
 | **IA generativa e agentes** | Agentes com RAG, multiagentes, ferramentas e memória; avaliação e deploy |
 | **MLOps / LLMOps** | Pipelines, versionamento, observabilidade e deploy de modelos e agentes |
 | **Modelagem em seguros** | Pricing (GLM Tweedie, XGBoost, SHAP), frequência × severidade, risco |
-| **Ensino** | Cursos e formação em IA, dados e Python |
+| **Ensino e mentoria** | Cursos, formação e mentorias em IA, dados e Python |
 
 ## Stack
 
@@ -44,4 +44,4 @@ Compartilho conteúdo sobre LLMs, agentes e dados no Instagram: [@dev.ialab](htt
 
 ## Contato
 
-Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6).
+Ofereço mentorias em IA e dados. Se quiser conversar sobre mentoria, parcerias ou oportunidades, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6).
