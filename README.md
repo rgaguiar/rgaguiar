@@ -29,7 +29,7 @@ Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente
 
 ## Stack
 
-`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `Agno` · `Gradio` · `Docker` · `Kubernetes` · `AWS` · `GCP (Cloud Run)` · `uv`
+`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `LangGraph` · `Agno` · `Gradio` · `Docker` · `Kubernetes` · `AWS` · `GCP (Cloud Run)` · `uv`· `Vector Data Base`
 
 ## Projetos em destaque
 
