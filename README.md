@@ -1,20 +1,20 @@
 <h1 align="center">Rafael Aguiar</h1>
 
 <p align="center">
-  <b>AI Engineer · Cientista de Dados Sênior</b><br>
-  LLMs, agentes e MLOps em produção · Modelagem de pricing e risco em seguros<br>
-  Fortaleza, CE · Aberto a oportunidades (remoto)
+<b>Engenheiro de IA Sênior · Cientista de Dados</b><br>
+Agentes, RAG, LLMOps e MLOps em produção · Modelagem de pricing e risco em seguros<br>
+Fortaleza, CE · Aberto a oportunidades (remoto ou híbrido em Fortaleza)
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Aguiar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Aguiar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
 
 ## Sobre
 
-Estatístico (UFC), especialista em Ciência de Dados e mestre em IA (IA generativa e visão computacional).
+Estatístico (UFC), especialista em Ciência de Dados e mestre em Visão Computacional.
 Coloco modelos e agentes em produção: do dado ao deploy, com avaliação, monitoramento e foco em resultado de negócio.
 Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente).
 
@@ -29,16 +29,14 @@ Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente
 
 ## Stack
 
-`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `Agno` · `Gradio` · `Docker` · `GCP (Cloud Run)` · `uv`
+`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `Agno` · `Gradio` · `Docker` · `Kubernetes` · `AWS` · `GCP (Cloud Run)` · `uv`
 
 ## Projetos em destaque
 
-> Troque os itens abaixo conforme os projetos que você quiser fixar (4 a 6). Cada um deve ter um README com problema, demo, arquitetura e resultado.
-
-- **[supermercado-ia](https://github.com/rgaguiar/supermercado-ia)**: bot de pedidos por chat para supermercado (LLM, carrinho, catálogo e pedidos). <!-- adicionar: demo e resultado -->
+- **[supermercado-ia](https://github.com/rgaguiar/supermercado-ia)**: bot de pedidos por chat para supermercado (LLM, carrinho, catálogo e pedidos).
+- **[llamaindex-rag-agentereact](https://github.com/rgaguiar/llamaindex-rag-agentereact)**: agente de raciocínio autônomo (ReAct) com RAG em LlamaIndex.
 - **[Ciência de Dados para Seguros](https://github.com/rgaguiar/Ciencia-de-Dados-para-Seguros)**: curso aberto com 6 fases, de estatística a MLOps, aplicado a seguros.
-- **[mlops-projects](https://github.com/rgaguiar/mlops-projects)**: projetos de MLOps ponta a ponta. <!-- adicionar: descrição e arquitetura -->
-- <!-- adicionar: projeto de agente com RAG e avaliação, com link para o demo -->
+- **[mlops-projects](https://github.com/rgaguiar/mlops-projects)**: projetos de MLOps ponta a ponta.
 
 ## Artigos e conteúdo
 
