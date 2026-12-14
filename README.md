@@ -36,7 +36,7 @@ Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente
 - **[supermercado-ia](https://github.com/rgaguiar/supermercado-ia)**: bot de pedidos por chat para supermercado (LLM, carrinho, catálogo e pedidos).
 - **[llamaindex-rag-agentereact](https://github.com/rgaguiar/llamaindex-rag-agentereact)**: agente de raciocínio autônomo (ReAct) com RAG em LlamaIndex.
 - **[Ciência de Dados para Seguros](https://github.com/rgaguiar/Ciencia-de-Dados-para-Seguros)**: curso aberto com 6 fases, de estatística a MLOps, aplicado a seguros.
-- **[mlops-projects](https://github.com/rgaguiar/mlops-projects)**: projetos de MLOps ponta a ponta.
+- **[proc-img](https://github.com/rgaguiar/proc-img)**: visão computacional para reconhecimento de números de cartão de crédito em imagens.
 
 ## Artigos e conteúdo
 
