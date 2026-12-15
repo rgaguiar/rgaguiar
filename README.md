@@ -8,6 +8,7 @@ Fortaleza, CE · Aberto a oportunidades (remoto ou híbrido em Fortaleza)
 
 <p align="center">
 <a href="https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6"><img src="https://img.shields.io/badge/LinkedIn-Rafael%20Aguiar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://rgaguiar.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-rgaguiar.github.io-1f2937?style=flat-square&logo=githubpages&logoColor=white" alt="Portfólio"></a>
 </p>
 
 ---
@@ -29,7 +30,7 @@ Também ensino IA e dados (formação de 96h em IA Generativa, do zero ao agente
 
 ## Stack
 
-`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `LangGraph` · `Agno` · `Gradio` · `Docker` · `Kubernetes` · `AWS` · `GCP (Cloud Run)` · `uv`· `Vector Data Base (ChromaDB, Redis, FAISS, PGVector)`
+`Python` · `SQL` · `R` · `scikit-learn` · `XGBoost` · `SHAP` · `LangChain` · `LangGraph` · `LlamaIndex` · `Agno` · `Gradio` · `Docker` · `Kubernetes` · `AWS` · `GCP (Cloud Run)` · `uv`· `Vector Data Base (ChromaDB, Redis, FAISS, PGVector)`
 
 ## Projetos em destaque
 
@@ -44,4 +45,4 @@ Compartilho conteúdo sobre LLMs, agentes e dados no Instagram: [@dev.ialab](htt
 
 ## Contato
 
-Ofereço mentorias em IA e dados. Se quiser conversar sobre mentoria, parcerias ou oportunidades, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6).
+Ofereço mentorias em IA e dados. Se quiser conversar sobre mentoria, parcerias ou oportunidades, fale comigo pelo [formulário do portfólio](https://rgaguiar.github.io/contato/) ou pelo [LinkedIn](https://www.linkedin.com/in/rafael-g-aguiar-1b513ab6).
